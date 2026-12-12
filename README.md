@@ -2,7 +2,7 @@
 
 Economics and data science student at **Davidson College** (Class of 2030). I build software people actually use, and I test my own models against real markets before trusting them.
 
-- Founded **Plearun**, an offline legal AI tool for defense lawyers. It won Davidson's Fall 2026 IdeaSprint and went from idea to live law-firm demos in eight weeks.
+- Founded and led **Plearun** (Oct to Dec 2026), a legal AI startup, and built its offline tool for lawyers. It won Davidson's Fall 2026 IdeaSprint, and within eight weeks of the idea I had lined up potential pilot users through personal connections.
 - Built freight pricing and document-scanning tools now used across **8+ branches** of a logistics company in India.
 - First author of a published study on central bank communication and market volatility (IJFMR, 2025).
 
