@@ -10,9 +10,9 @@ Economics and data science student at **Davidson College** (Class of 2030). I bu
 
 | Project | What it does | Stack |
 |---|---|---|
-| [soccer_quant](https://github.com/dhairyamittal8/soccer_quant) | Football forecasting and paper-trading system, tested walk-forward on 50,000+ matches. It matches Pinnacle's opening odds, and a line-shopping signal beat the closing price on 72.5% of 193 held-out bets. 1,600+ tests and a public weekly track record. | Python, PyMC, LightGBM, GitHub Actions |
-| [fwdmd](https://github.com/dhairyamittal8/fwdmd) ([live](https://fwdmd.vercel.app)) | Free fact-checker for WhatsApp health forwards in English, Hindi, Bengali and Hinglish. It draws on public-health sources and published fact-checks, and can flag claims as unverified. | Next.js, TypeScript, Vercel |
-| [ladder-holdout](https://github.com/dhairyamittal8/ladder-holdout) | A referee for model testing: it stops repeated backtests from making a weak model look good. It rejected every losing model on 4,600+ matches and 2,400+ Kalshi contracts. | Python |
+| [soccer_quant](https://github.com/dhairyamittal8/soccer_quant) | Football forecasting and paper-trading system, tested walk-forward on 50,000+ matches. It matches Pinnacle's opening odds, and a line-shopping signal beat the closing price on 72.5% of 193 held-out bets. 1,600+ tests and a public twice-weekly track record. | Python, PyMC, LightGBM, GitHub Actions |
+| [fwdmd](https://github.com/dhairyamittal8/fwdmd) ([live](https://fwdmd-brown.vercel.app)) | Free fact-checker for WhatsApp health forwards in English, Hindi, Bengali and Hinglish, with a website, Telegram bot and WhatsApp bot. It answers from 173 vetted health myths and declines when it isn't sure. On 199 real fact-checked rumors it gave the right fact for 157 and a wrong match for 4. | Next.js, TypeScript, Vercel |
+| [ladder-holdout](https://github.com/dhairyamittal8/ladder-holdout) | A referee for "my model beats the market" claims. It resists peeking, trying many models and quietly deleting losses. In simulations where no edge exists, common tests falsely found one 25-42% of the time and this tool 0%. 233 tests and written proofs. | Python |
 
 ## Tools I use
 
