@@ -11,7 +11,7 @@ Economics and data science student at **Davidson College** (Class of 2030). I bu
 | Project | What it does | Stack |
 |---|---|---|
 | [soccer_quant](https://github.com/dhairyamittal8/soccer_quant) | Football forecasting and paper-trading system, tested walk-forward on 50,000+ matches. It matches Pinnacle's opening odds, and a line-shopping signal beat the closing price on 72.5% of 193 held-out bets. 1,600+ tests and a public weekly track record. | Python, PyMC, LightGBM, GitHub Actions |
-| [fwdmd](https://github.com/dhairyamittal8/fwdmd) ([live](https://fwdmd.vercel.app)) | Free fact-checker for WhatsApp health forwards in English, Hindi, Bengali and Hinglish. It cites only WHO and Indian government sources and declines when it isn't sure. | Next.js, TypeScript, Vercel |
+| [fwdmd](https://github.com/dhairyamittal8/fwdmd) ([live](https://fwdmd.vercel.app)) | Free fact-checker for WhatsApp health forwards in English, Hindi, Bengali and Hinglish. It draws on public-health sources and published fact-checks, and can flag claims as unverified. | Next.js, TypeScript, Vercel |
 | [ladder-holdout](https://github.com/dhairyamittal8/ladder-holdout) | A referee for model testing: it stops repeated backtests from making a weak model look good. It rejected every losing model on 4,600+ matches and 2,400+ Kalshi contracts. | Python |
 
 ## Tools I use
